@@ -1,1 +1,1 @@
-https://deepwiki.com/clibequilibrium/EquilibriumEngine/1-overview
+[DeepWiki Documentation](https://deepwiki.com/clibequilibrium/EquilibriumEngine/1-overview)
